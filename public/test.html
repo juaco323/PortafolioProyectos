@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Imágenes</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        img {
+            max-width: 100%;
+            border: 2px solid #50b6d9;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .success {
+            background: #22c55e;
+        }
+        .error {
+            background: #ef4444;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Test de Rutas de Imágenes</h1>
+        
+        <h2>Proyecto 1</h2>
+        <img src="/projects/project-1/1.png" alt="Proyecto 1 - Imagen 1" onload="console.log('Imagen 1 cargada')" onerror="console.log('Error cargando imagen 1')">
+        <img src="/projects/project-1/2.png" alt="Proyecto 1 - Imagen 2" onload="console.log('Imagen 2 cargada')" onerror="console.log('Error cargando imagen 2')">
+        <img src="/projects/project-1/3.png" alt="Proyecto 1 - Imagen 3" onload="console.log('Imagen 3 cargada')" onerror="console.log('Error cargando imagen 3')">
+
+        <h2>Proyecto 2</h2>
+        <img src="/projects/project-2/1.png" alt="Proyecto 2 - Imagen 1" onload="console.log('Proyecto 2 Imagen 1 cargada')" onerror="console.log('Error cargando Proyecto 2 Imagen 1')">
+        
+        <div id="status"></div>
+    </div>
+
+    <script>
+        // Verificar que las imágenes se cargan
+        const images = document.querySelectorAll('img');
+        const statusDiv = document.getElementById('status');
+        let loaded = 0;
+        let failed = 0;
+
+        images.forEach((img, index) => {
+            img.addEventListener('load', () => {
+                loaded++;
+                console.log(`Imagen ${index} cargada exitosamente`);
+                updateStatus();
+            });
+            img.addEventListener('error', () => {
+                failed++;
+                console.log(`Error cargando imagen ${index}: ${img.src}`);
+                updateStatus();
+            });
+        });
+
+        function updateStatus() {
+            statusDiv.innerHTML = `<div class="status ${failed === 0 ? 'success' : 'error'}">Imágenes cargadas: ${loaded} | Errores: ${failed}</div>`;
+        }
+    </script>
+</body>
+</html>
