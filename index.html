@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joaquín Fuenzalida - Portafolio</title>
+  </head>
+  <body>
+    <div data-controller="navigation scroll theme">
+      <!-- NAVBAR -->
+      <nav class="fixed top-0 left-0 right-0 bg-secondary/95 backdrop-blur-md border-b border-gray-700 z-50 transition-colors duration-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex justify-between items-center h-16">
+            <div class="text-2xl font-bold text-accent">JF</div>
+            
+            <!-- Mobile menu button -->
+            <div class="md:hidden flex items-center gap-2">
+              <button data-action="click->theme#toggle" data-target="theme.toggle theme.label" class="btn-theme text-xs font-semibold px-2 py-1 rounded">
+                🌙 Modo nocturno
+              </button>
+              <button data-action="click->navigation#toggleMenu" data-target="navigation.menuButton" class="text-gray-300 hover:text-accent transition p-1">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Desktop menu -->
+            <div class="hidden md:flex gap-8 items-center">
+              <a href="#home" class="text-gray-300 hover:text-accent transition text-sm font-medium">Inicio</a>
+              <a href="#about" class="text-gray-300 hover:text-accent transition text-sm font-medium">Acerca de</a>
+              <a href="#services" class="text-gray-300 hover:text-accent transition text-sm font-medium">Servicios</a>
+              <a href="#timeline" class="text-gray-300 hover:text-accent transition text-sm font-medium">Trayectoria</a>
+              <a href="#skills" class="text-gray-300 hover:text-accent transition text-sm font-medium">Habilidades</a>
+              <a href="#projects" class="text-gray-300 hover:text-accent transition text-sm font-medium">Proyectos</a>
+              <a href="#contact" class="text-gray-300 hover:text-accent transition text-sm font-medium">Contacto</a>
+              <button data-action="click->theme#toggle" data-target="theme.toggle theme.label" class="btn-theme text-xs font-semibold px-3 py-1 rounded">
+                🌙 Modo nocturno
+              </button>
+            </div>
+          </div>
+          
+          <!-- Mobile menu -->
+          <div data-target="navigation.mobileMenu" class="mobile-menu hidden md:hidden pb-4 border-t border-gray-700 mt-2">
+            <a href="#home" class="block px-3 py-2 text-gray-300 hover:text-accent transition text-sm font-medium">Inicio</a>
+            <a href="#about" class="block px-3 py-2 text-gray-300 hover:text-accent transition text-sm font-medium">Acerca de</a>
+            <a href="#services" class="block px-3 py-2 text-gray-300 hover:text-accent transition text-sm font-medium">Servicios</a>
+            <a href="#timeline" class="block px-3 py-2 text-gray-300 hover:text-accent transition text-sm font-medium">Trayectoria</a>
+            <a href="#skills" class="block px-3 py-2 text-gray-300 hover:text-accent transition text-sm font-medium">Habilidades</a>
+            <a href="#projects" class="block px-3 py-2 text-gray-300 hover:text-accent transition text-sm font-medium">Proyectos</a>
+            <a href="#contact" class="block px-3 py-2 text-gray-300 hover:text-accent transition text-sm font-medium">Contacto</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- HERO SECTION -->
+      <section id="home" class="pt-16 sm:pt-20 md:pt-24 pb-12 sm:pb-16 md:pb-16 px-4 sm:px-6 lg:px-8 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto w-full">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 items-center">
+            <div>
+              <p class="text-accent text-lg font-semibold mb-2">Bienvenido</p>
+              <h1 class="text-5xl sm:text-6xl font-bold text-white mb-4">
+                Joaquín Fuenzalida
+              </h1>
+              <p class="text-2xl text-gray-400 mb-3 font-semibold">
+                Ingeniero en Computación e Informática
+              </p>
+              <p class="text-gray-500 mb-6 text-lg leading-relaxed max-w-lg">
+                Estudiante de último año con experiencia en desarrollo de aplicaciones web, móvil y de escritorio. Especializado en pensamiento crítico, liderazgo y trabajo en equipo.
+              </p>
+              
+              <div class="flex gap-4 flex-wrap mb-8">
+                <a href="#projects" class="bg-accent text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 transition">
+                  Ver Proyectos
+                </a>
+                <a href="#contact" class="border-2 border-accent text-accent px-8 py-3 rounded-lg font-semibold hover:bg-accent hover:text-white transition">
+                  Contactarme
+                </a>
+              </div>
+
+              <div class="grid grid-cols-3 gap-6">
+                <div>
+                  <p class="text-3xl font-bold text-accent">8+</p>
+                  <p class="text-gray-400 text-sm">Proyectos</p>
+                </div>
+                <div>
+                  <p class="text-3xl font-bold text-accent">5</p>
+                  <p class="text-gray-400 text-sm">Lenguajes</p>
+                </div>
+                <div>
+                  <p class="text-3xl font-bold text-accent">∞</p>
+                  <p class="text-gray-400 text-sm">Pasión</p>
+                </div>
+              </div>
+            </div>
+            <div class="hidden md:flex justify-center">
+              <div class="w-72 h-72 rounded-full bg-gradient-to-br from-accent to-blue-600 p-1">
+                <div class="w-full h-full rounded-full bg-secondary flex items-center justify-center text-8xl font-bold text-accent">
+                  JF
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700" data-observe>
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-16">
+            <p class="text-accent text-lg font-semibold mb-2">ACERCA DE</p>
+            <h2 class="text-4xl font-bold text-white">Quién Soy</h2>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+              <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                Soy estudiante de último año de Ingeniería en Computación e Informática con una fuerte pasión por el desarrollo de software. A lo largo de mi carrera he desarrollado habilidades técnicas sólidas en múltiples lenguajes de programación.
+              </p>
+              <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                Mi experiencia como freelancer me ha permitido desarrollar aplicaciones completas, desde aplicaciones de escritorio hasta soluciones web y móviles. Destaco por mi capacidad de pensamiento crítico, liderazgo y colaboración en equipo.
+              </p>
+              <p class="text-gray-400 text-lg leading-relaxed">
+                Tengo un enfoque centrado en las necesidades del cliente y la empresa, buscando siempre crear soluciones que agreguen valor y resuelvan problemas reales.
+              </p>
+            </div>
+
+            <div class="space-y-6">
+              <div class="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
+                <h3 class="text-xl font-semibold label-blue mb-2">📍 Ubicación</h3>
+                <p class="text-gray-400">Chile</p>
+              </div>
+              <div class="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
+                <h3 class="text-xl font-semibold label-purple mb-2">🎓 Educación</h3>
+                <p class="text-gray-400">Ingeniería en Computación e Informática - Último año</p>
+              </div>
+              <div class="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
+                <h3 class="text-xl font-semibold label-green mb-2">💼 Experiencia</h3>
+                <p class="text-gray-400">Desarrollo como Freelancer</p>
+              </div>
+              <div class="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
+                <h3 class="text-xl font-semibold label-orange mb-2">🎯 Especialidad</h3>
+                <p class="text-gray-400">Liderazgo, Trabajo en Equipo, Enfoque al Cliente</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION -->
+      <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700" data-observe>
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-16">
+            <p class="text-accent text-lg font-semibold mb-2">HABILIDADES PRINCIPALES</p>
+            <h2 class="text-4xl font-bold text-white">Lo Que Ofrezco</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg p-8 hover:border-accent transition group">
+              <div class="text-5xl mb-4 group-hover:scale-110 transition duration-300">💻</div>
+              <h3 class="text-xl font-semibold label-blue mb-3">Desarrollo de Software</h3>
+              <p class="text-gray-400">Aplicaciones web, móviles y de escritorio con tecnologías modernas</p>
+            </div>
+
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg p-8 hover:border-accent transition group">
+              <div class="text-5xl mb-4 group-hover:scale-110 transition duration-300">🎯</div>
+              <h3 class="text-xl font-semibold label-purple mb-3">Soluciones Personalizadas</h3>
+              <p class="text-gray-400">Enfoque centrado en necesidades específicas del cliente</p>
+            </div>
+
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg p-8 hover:border-accent transition group">
+              <div class="text-5xl mb-4 group-hover:scale-110 transition duration-300">🚀</div>
+              <h3 class="text-xl font-semibold label-green mb-3">Implementación Ágil</h3>
+              <p class="text-gray-400">Metodologías ágiles y trabajo colaborativo en equipo</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TIMELINE SECTION -->
+      <section id="timeline" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700" data-observe>
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-16">
+            <p class="text-accent text-lg font-semibold mb-2">TRAYECTORIA</p>
+            <h2 class="text-4xl font-bold text-white">Educación y Experiencia</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Educación -->
+            <div>
+              <h3 class="text-2xl font-bold text-white mb-8">Educación</h3>
+              <div class="space-y-8">
+                <div class="flex gap-4 relative pb-8 border-l-2 border-accent pl-6">
+                  <div class="absolute -left-3 mt-1.5 w-4 h-4 rounded-full bg-accent"></div>
+                  <div>
+                    <div class="flex items-center gap-2 mb-2">
+                      <span class="text-accent font-semibold">Actualmente</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-1">Ingeniería en Computación e Informática</h4>
+                    <p class="text-gray-400 text-sm mb-2">Último Año</p>
+                    <p class="text-gray-500 text-sm">Universidad en Chile</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experiencia -->
+            <div>
+              <h3 class="text-2xl font-bold text-white mb-8">Experiencia Profesional</h3>
+              <div class="space-y-8">
+                <div class="flex gap-4 relative pb-8 border-l-2 border-accent pl-6">
+                  <div class="absolute -left-3 mt-1.5 w-4 h-4 rounded-full bg-accent"></div>
+                  <div>
+                    <div class="flex items-center gap-2 mb-2">
+                      <span class="text-accent font-semibold">2020 - Presente</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-1">Desarrollador Freelancer</h4>
+                    <p class="text-gray-400 text-sm mb-2">Trabajo Independiente</p>
+                    <p class="text-gray-500 text-sm">Desarrollo de múltiples proyectos web, móviles y de escritorio</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4 relative border-l-2 border-gray-700 pl-6">
+                  <div class="absolute -left-3 mt-1.5 w-4 h-4 rounded-full bg-gray-700"></div>
+                  <div>
+                    <div class="flex items-center gap-2 mb-2">
+                      <span class="text-gray-400 font-semibold">Proyectos en Equipo</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-1">Colaboración en Proyectos</h4>
+                    <p class="text-gray-400 text-sm mb-2">Metodologías Ágiles</p>
+                    <p class="text-gray-500 text-sm">Participación en proyectos universitarios y colaborativos</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS & AWARDS SECTION -->
+      <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700" data-observe>
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-16">
+            <p class="text-accent text-lg font-semibold mb-2">TALENTOS</p>
+            <h2 class="text-4xl font-bold text-white">Habilidades y Lenguajes</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <!-- Lenguajes -->
+            <div>
+              <h3 class="text-2xl font-bold text-white mb-8">Lenguajes de Programación</h3>
+              <div class="space-y-4">
+                
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">🐍</span>
+                  <span class="text-white font-semibold">Python</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">☕</span>
+                  <span class="text-white font-semibold">Java</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">⚡</span>
+                  <span class="text-white font-semibold">JavaScript</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl font-bold text-accent">C</span>
+                  <span class="text-white font-semibold">C</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl font-bold text-accent">C++</span>
+                  <span class="text-white font-semibold">C++</span>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Habilidades Blandas -->
+            <div>
+              <h3 class="text-2xl font-bold text-white mb-8">Habilidades Blandas</h3>
+              <div class="space-y-4">
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">🧠</span>
+                  <span class="text-white font-semibold">Pensamiento Crítico</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">🤝</span>
+                  <span class="text-white font-semibold">Trabajo en Equipo</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">👨‍💼</span>
+                  <span class="text-white font-semibold">Liderazgo</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">💬</span>
+                  <span class="text-white font-semibold">Comunicación</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-4 bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg hover:border-accent transition">
+                  <span class="text-3xl">🎯</span>
+                  <span class="text-white font-semibold">Enfoque al Cliente</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700" data-observe>
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-16">
+            <p class="text-accent text-lg font-semibold mb-2">PORTAFOLIO</p>
+            <h2 class="text-4xl font-bold text-white">Proyectos Destacados</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Project 1 -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg overflow-hidden hover:border-accent transition group">
+              <div class="bg-gradient-to-br from-accent/20 to-blue-600/20 h-40 flex items-center justify-center">
+                <span class="text-6xl">🖥️</span>
+              </div>
+              <div class="p-6">
+                <p class="text-accent font-semibold text-sm mb-2">ESCRITORIO</p>
+                <h3 class="text-lg font-semibold text-white mb-2">Filtro Clientes Custom TKinter</h3>
+                <p class="text-gray-400 text-sm mb-4">Aplicación para gestión de clientes con interfaz personalizada en TKinter y SQLite.</p>
+                <a href="https://github.com/juaco323/filtroClientesCustomTKinter" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-blue-400 font-semibold transition">
+                  Ver Proyecto
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg overflow-hidden hover:border-accent transition group">
+              <div class="bg-gradient-to-br from-accent/20 to-blue-600/20 h-40 flex items-center justify-center">
+                <span class="text-6xl">📱</span>
+              </div>
+              <div class="p-6">
+                <p class="text-accent font-semibold text-sm mb-2">MÓVIL</p>
+                <h3 class="text-lg font-semibold text-white mb-2">QR Universidad React Native</h3>
+                <p class="text-gray-400 text-sm mb-4">App móvil para gestión de códigos QR universitarios con React Native.</p>
+                <a href="https://github.com/juaco323/QR-universidad-REACT-NATIVE" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-blue-400 font-semibold transition">
+                  Ver Proyecto
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg overflow-hidden hover:border-accent transition group">
+              <div class="bg-gradient-to-br from-accent/20 to-blue-600/20 h-40 flex items-center justify-center">
+                <span class="text-6xl">🏀</span>
+              </div>
+              <div class="p-6">
+                <p class="text-accent font-semibold text-sm mb-2">WEB</p>
+                <h3 class="text-lg font-semibold text-white mb-2">UNAB Sporting Court</h3>
+                <p class="text-gray-400 text-sm mb-4">Plataforma web para reserva y gestión de canchas deportivas universitarias.</p>
+                <a href="https://github.com/rollingTrickster/unab-sporting-court" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-blue-400 font-semibold transition">
+                  Ver Proyecto
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg overflow-hidden hover:border-accent transition group">
+              <div class="bg-gradient-to-br from-accent/20 to-blue-600/20 h-40 flex items-center justify-center">
+                <span class="text-6xl">⚽</span>
+              </div>
+              <div class="p-6">
+                <p class="text-accent font-semibold text-sm mb-2">MÓVIL</p>
+                <h3 class="text-lg font-semibold text-white mb-2">Sporting Court App</h3>
+                <p class="text-gray-400 text-sm mb-4">App móvil complementaria para gestión de reservas de canchas deportivas con Firebase.</p>
+                <a href="https://github.com/juaco323/Sporting-Court-App-m-vil" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-blue-400 font-semibold transition">
+                  Ver Proyecto
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg overflow-hidden hover:border-accent transition group">
+              <div class="bg-gradient-to-br from-accent/20 to-blue-600/20 h-40 flex items-center justify-center">
+                <span class="text-6xl">🐱</span>
+              </div>
+              <div class="p-6">
+                <p class="text-accent font-semibold text-sm mb-2">MÓVIL</p>
+                <h3 class="text-lg font-semibold text-white mb-2">AppGato</h3>
+                <p class="text-gray-400 text-sm mb-4">Aplicación móvil para entretenimiento y gestión de tareas con interfaz divertida.</p>
+                <a href="https://github.com/juaco323/AppGato" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-blue-400 font-semibold transition">
+                  Ver Proyecto
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg overflow-hidden hover:border-accent transition group">
+              <div class="bg-gradient-to-br from-accent/20 to-blue-600/20 h-40 flex items-center justify-center">
+                <span class="text-6xl">🌤️</span>
+              </div>
+              <div class="p-6">
+                <p class="text-accent font-semibold text-sm mb-2">MÓVIL</p>
+                <h3 class="text-lg font-semibold text-white mb-2">App Clima con API</h3>
+                <p class="text-gray-400 text-sm mb-4">App móvil que obtiene información meteorológica en tiempo real desde APIs externas.</p>
+                <a href="https://github.com/juaco323/App-clima-con-API" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-blue-400 font-semibold transition">
+                  Ver Proyecto
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="text-center mt-12">
+            <a href="https://github.com/juaco323?tab=repositories" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-blue-400 font-semibold transition">
+              Ver Todos los Proyectos
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700" data-observe>
+        <div class="max-w-4xl mx-auto">
+          <div class="mb-16">
+            <p class="text-accent text-lg font-semibold mb-2">CONTACTO</p>
+            <h2 class="text-4xl font-bold text-white">Hablemos Sobre Tu Próximo Proyecto</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <!-- Email -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg p-8 hover:border-accent transition text-center">
+              <div class="text-4xl mb-4">✉️</div>
+              <h3 class="text-lg font-semibold text-white mb-2">Email</h3>
+              <p class="text-gray-400 text-sm">Disponible para consultas profesionales</p>
+            </div>
+
+            <!-- WhatsApp/Phone -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg p-8 hover:border-accent transition text-center">
+              <div class="text-4xl mb-4">📱</div>
+              <h3 class="text-lg font-semibold text-white mb-2">Disponibilidad</h3>
+              <p class="text-gray-400 text-sm">Proyectos freelance y colaboraciones</p>
+            </div>
+
+            <!-- Location -->
+            <div class="bg-primary/30 backdrop-blur-sm border border-gray-700 rounded-lg p-8 hover:border-accent transition text-center">
+              <div class="text-4xl mb-4">📍</div>
+              <h3 class="text-lg font-semibold text-white mb-2">Ubicación</h3>
+              <p class="text-gray-400 text-sm">Chile - Trabajo Remoto</p>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="bg-gradient-to-r from-accent/20 to-blue-600/20 border border-accent rounded-lg p-8">
+            <h3 class="text-2xl font-semibold text-white mb-6 text-center">Conectemos</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/joaqu%C3%ADn-fuenzalida-cornejo-178360224/" target="_blank" class="flex items-center gap-4 p-6 bg-primary/50 rounded-lg hover:bg-primary/70 transition group">
+                <svg class="w-12 h-12 text-blue-500 group-hover:scale-110 transition" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"/>
+                </svg>
+                <div>
+                  <h4 class="text-white font-semibold mb-1">LinkedIn</h4>
+                  <p class="text-gray-400 text-sm">Ver perfil profesional</p>
+                </div>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/juaco323?tab=repositories" target="_blank" class="flex items-center gap-4 p-6 bg-primary/50 rounded-lg hover:bg-primary/70 transition group">
+                <svg class="w-12 h-12 text-gray-300 group-hover:scale-110 transition" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                <div>
+                  <h4 class="text-white font-semibold mb-1">GitHub</h4>
+                  <p class="text-gray-400 text-sm">Ver repositorios</p>
+                </div>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="border-t border-gray-700 bg-primary/50 py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div>
+              <h4 class="text-white font-semibold mb-4">Navegación</h4>
+              <div class="space-y-2">
+                <a href="#home" class="text-gray-400 hover:text-accent transition text-sm block">Inicio</a>
+                <a href="#about" class="text-gray-400 hover:text-accent transition text-sm block">Acerca de</a>
+                <a href="#projects" class="text-gray-400 hover:text-accent transition text-sm block">Proyectos</a>
+              </div>
+            </div>
+            <div>
+              <h4 class="text-white font-semibold mb-4">Conectar</h4>
+              <div class="space-y-2">
+                <a href="https://github.com/juaco323" target="_blank" class="text-gray-400 hover:text-accent transition text-sm block">GitHub</a>
+                <a href="https://www.linkedin.com/in/joaqu%C3%ADn-fuenzalida-cornejo-178360224/" target="_blank" class="text-gray-400 hover:text-accent transition text-sm block">LinkedIn</a>
+              </div>
+            </div>
+            <div>
+              <h4 class="text-white font-semibold mb-4">Tech Stack</h4>
+              <p class="text-gray-400 text-sm">Stimulus.js + Tailwind CSS</p>
+            </div>
+          </div>
+          
+          <div class="border-t border-gray-700 pt-8 text-center">
+            <p class="text-gray-400 text-sm">
+              © 2026 Joaquín Fuenzalida. Todos los derechos reservados.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
