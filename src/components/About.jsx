@@ -6,7 +6,7 @@ const About = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div>
             <p className="text-gray-400 text-lg mb-6 leading-relaxed">
-              Soy estudiante de último año de Ingeniería en Computación e Informática y desarrollador freelancer, enfocado en crear soluciones web, móviles y de escritorio.
+              Soy estudiante de último semestre de Ingeniería en Computación e Informática en la Universidad Andrés Bello. Desarrollo software de punta a punta: APIs con FastAPI, apps móviles con React Native y Kotlin, aplicaciones de escritorio con Tauri y Python, y plataformas IoT sobre AWS.
             </p>
             <p className="text-gray-400 text-lg mb-6 leading-relaxed">
               Me caracterizo por el pensamiento crítico, liderazgo y trabajo en equipo, con un enfoque centrado en entregar valor real a clientes y empresas.

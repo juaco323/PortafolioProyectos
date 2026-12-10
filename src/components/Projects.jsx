@@ -7,63 +7,65 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      name: "Filtro Clientes Custom TKinter",
-      description: "Aplicación de escritorio para gestión de clientes con interfaz personalizados en TKinter.",
+      name: "allEmu — Emulador multi-consola",
+      description: "Emulador libre y en español sobre núcleos libretro para Windows, Linux y Android: biblioteca de 15 consolas, modo consola con mando, carátulas automáticas, RetroAchievements y actualizaciones firmadas desde la app.",
+      type: "Escritorio / Móvil",
+      technologies: ["Rust", "Tauri 2", "JavaScript", "Kotlin", "libretro"],
+      icon: "🎮",
+      github: "https://github.com/juaco323/allEmu_x",
+      links: [{ label: "Versión Android", url: "https://github.com/juaco323/allEmu_Android" }],
+      images: ['/projects/allemu/1.png', '/projects/allemu/2.png', '/projects/allemu/3.png', '/projects/allemu/4.png', '/projects/allemu/5.png', '/projects/allemu/6.png']
+    },
+    {
+      id: 2,
+      name: "Calculadora Muscular",
+      description: "App móvil que evalúa la salud muscular de alumnos grabando pruebas físicas con la cámara. Estimación de pose en el dispositivo, análisis de video en el backend y modelo de ML para riesgo de sarcopenia.",
+      type: "Móvil + Backend",
+      technologies: ["React Native", "TypeScript", "FastAPI", "MediaPipe / OpenCV", "scikit-learn", "Supabase"],
+      icon: "💪",
+      github: "https://github.com/juaco323/calculadoraMuscularAppMovil",
+      links: [{ label: "Backend", url: "https://github.com/juaco323/calculadoraMuscular_Backend" }],
+      images: ['/projects/calculadora/1.png']
+    },
+    {
+      id: 3,
+      name: "Monitoreo de Agua — Embalse de Arándanos",
+      description: "Plataforma IoT de monitoreo en tiempo real de pH, temperatura y conductividad, con alertas, histórico y exportación a PDF. Proyecto de Ingeniería de Software (UNAB).",
+      type: "IoT / Web",
+      technologies: ["ESP8266", "AWS IoT Core", "FastAPI", "MongoDB", "Vue 3", "Docker"],
+      icon: "💧",
+      github: "https://github.com/capa8Team/IngSw2-Monitoreo_Agua_Embalse_Arandanos",
+      images: []
+    },
+    {
+      id: 4,
+      name: "Asistente de ofimática con OpenClaw",
+      description: "Dos agentes de IA (administrador y empleado) dockerizados, con bot de Telegram, autenticación por perfil, integración con Gmail y Google Drive y skills de auditoría de código.",
+      type: "IA / Automatización",
+      technologies: ["OpenClaw (LLMs)", "Python", "Docker", "Telegram Bot API"],
+      icon: "🤖",
+      github: "https://github.com/juaco323/asistenteOpenClaw",
+      images: []
+    },
+    {
+      id: 5,
+      name: "Buscador de Clientes ISP",
+      description: "Aplicación de escritorio para un proveedor de internet: importa planillas Excel a SQLite y busca clientes por nombre, IP o ubicación, con filtros por zona.",
       type: "Escritorio",
-      technologies: ["Python", "TKinter", "SQLite"],
+      technologies: ["Python", "CustomTkinter", "Pandas", "SQLite"],
       icon: "🖥️",
       github: "https://github.com/juaco323/filtroClientesCustomTKinter",
       images: ['/projects/project-1/1.png', '/projects/project-1/2.png', '/projects/project-1/3.png']
     },
     {
-      id: 2,
-      name: "QR Universidad React Native",
-      description: "Aplicación móvil para gestión de códigos QR universitarios con React Native.",
+      id: 6,
+      name: "Registro QR UNAB",
+      description: "App Android para escanear, validar y guardar los QR de asistencia de la universidad como accesos rápidos personalizables.",
       type: "Móvil",
-      technologies: ["React Native", "JavaScript", "QR"],
+      technologies: ["Kotlin", "Jetpack Compose", "CameraX", "ML Kit"],
       icon: "📱",
-      github: "https://github.com/juaco323/QR-universidad-REACT-NATIVE",
-      images: ['/projects/project-2/1.jpeg', '/projects/project-2/2.jpeg', '/projects/project-2/3.jpeg']
-    },
-    {
-      id: 3,
-      name: "Sistema de reserva de salas",
-      description: "Proyecto académico de programación con enfoque en algoritmos y estructuras de datos.",
-      type: "Académico",
-      technologies: ["Python", "C", "Java"],
-      icon: "📚",
-      github: "https://github.com/juaco323/practicaN-1",
-      images: ['/projects/project-3/1.png', '/projects/project-3/2.png', '/projects/project-3/3.png']
-    },
-    {
-      id: 4,
-      name: "UNAB Sporting Court",
-      description: "Plataforma web para reserva y gestión de canchas deportivas de la universidad.",
-      type: "Web",
-      technologies: ["React", "Node.js", "MongoDB"],
-      icon: "🏀",
-      github: "https://github.com/rollingTrickster/unab-sporting-court",
-      images: ['/projects/project-4/1.png', '/projects/project-4/2.png', '/projects/project-4/3.png', '/projects/project-4/4.png', '/projects/project-4/5.png', '/projects/project-4/6.png']
-    },
-    {
-      id: 7,
-      name: "AppGato",
-      description: "Aplicación móvil divertida para entretenimiento y gestión de tareas.",
-      type: "Móvil",
-      technologies: ["React Native", "JavaScript"],
-      icon: "🐱",
-      github: "https://github.com/juaco323/AppGato",
+      github: "https://github.com/juaco323/appQrUni",
       images: []
-    },
-    {
-      id: 8,
-      name: "App Clima con API",
-      description: "Aplicación móvil que obtiene información meteorológica en tiempo real desde APIs externas.",
-      type: "Móvil",
-      technologies: ["React Native", "API REST", "JavaScript"],
-      icon: "🌤️",
-      github: "https://github.com/juaco323/App-clima-con-API",
-      images: ['/projects/project-8/1.jpeg', '/projects/project-8/2.jpeg', '/projects/project-8/3.jpeg']
     }
   ]
 
@@ -127,6 +129,7 @@ const Projects = () => {
                       </div>
                     ))}
                   </div>
+                  <div className="flex flex-wrap gap-x-6 gap-y-2">
                   <a
                     href={project.github}
                     target="_blank"
@@ -139,6 +142,19 @@ const Projects = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
                   </a>
+                  {project.links?.map(l => (
+                    <a
+                      key={l.url}
+                      href={l.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="text-accent hover:text-blue-400 font-semibold transition"
+                    >
+                      {l.label}
+                    </a>
+                  ))}
+                  </div>
                 </div>
               </div>
             ))}

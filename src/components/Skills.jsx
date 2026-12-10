@@ -1,16 +1,25 @@
 const Skills = () => {
   const skills = {
     languages: [
-      { name: 'JavaScript', logo: 'https://cdn.simpleicons.org/javascript/F7DF1E' },
       { name: 'Python', logo: 'https://cdn.simpleicons.org/python/3776AB' },
+      { name: 'TypeScript', logo: 'https://cdn.simpleicons.org/typescript/3178C6' },
+      { name: 'JavaScript', logo: 'https://cdn.simpleicons.org/javascript/F7DF1E' },
+      { name: 'Kotlin', logo: 'https://cdn.simpleicons.org/kotlin/7F52FF' },
+      { name: 'Rust', logo: 'https://cdn.simpleicons.org/rust/CE422B' },
       { name: 'Java', logo: 'https://cdn.simpleicons.org/openjdk/ED8B00' },
       { name: 'C++', logo: 'https://cdn.simpleicons.org/cplusplus/00599C' }
     ],
     technologies: [
-      { name: 'React', logo: 'https://cdn.simpleicons.org/react/61DAFB' },
+      { name: 'FastAPI', logo: 'https://cdn.simpleicons.org/fastapi/009688' },
       { name: 'React Native', logo: 'https://cdn.simpleicons.org/react/61DAFB' },
-      { name: 'Node.js', logo: 'https://cdn.simpleicons.org/nodedotjs/339933' },
-      { name: 'Firebase', logo: 'https://cdn.simpleicons.org/firebase/FFCA28' }
+      { name: 'Vue 3', logo: 'https://cdn.simpleicons.org/vuedotjs/4FC08D' },
+      { name: 'Tauri', logo: 'https://cdn.simpleicons.org/tauri/FFC131' },
+      { name: 'Docker', logo: 'https://cdn.simpleicons.org/docker/2496ED' },
+      { name: 'AWS (EC2, IoT Core)', logo: 'https://cdn.simpleicons.org/amazonwebservices/FF9900' },
+      { name: 'Supabase / PostgreSQL', logo: 'https://cdn.simpleicons.org/supabase/3FCF8E' },
+      { name: 'MongoDB', logo: 'https://cdn.simpleicons.org/mongodb/47A248' },
+      { name: 'OpenCV / MediaPipe', logo: 'https://cdn.simpleicons.org/opencv/5C3EE8' },
+      { name: 'n8n', logo: 'https://cdn.simpleicons.org/n8n/EA4B71' }
     ],
     softSkills: [
       { name: 'Trabajo en Equipo', emoji: '👥' },

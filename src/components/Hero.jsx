@@ -12,7 +12,7 @@ const Hero = () => {
               Ingeniero en Computación e Informática
             </p>
             <p className="text-gray-500 mb-6 text-lg leading-relaxed max-w-lg">
-              Estudiante de último año con experiencia en desarrollo de aplicaciones web, móvil y de escritorio. Especializado en pensamiento crítico, liderazgo y trabajo en equipo.
+              Estudiante de último semestre enfocado en backend y APIs, aplicaciones móviles y de escritorio, cloud/IoT y automatización con IA.
             </p>
             
             <div className="flex gap-4 flex-wrap mb-8">
@@ -26,11 +26,11 @@ const Hero = () => {
 
             <div className="grid grid-cols-3 gap-6">
               <div>
-                <p className="text-3xl font-bold text-accent">8+</p>
+                <p className="text-3xl font-bold text-accent">6+</p>
                 <p className="text-gray-400 text-sm">Proyectos</p>
               </div>
               <div>
-                <p className="text-3xl font-bold text-accent">5</p>
+                <p className="text-3xl font-bold text-accent">7</p>
                 <p className="text-gray-400 text-sm">Lenguajes</p>
               </div>
               <div>
