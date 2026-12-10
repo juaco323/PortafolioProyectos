@@ -86,16 +86,6 @@ export const projects = [
     images: [],
   },
   {
-    id: 'qr-kotlin',
-    year: '2025',
-    name: 'Registro QR UNAB',
-    description: 'App Android para escanear, validar y guardar los QR de asistencia de la universidad como accesos rápidos.',
-    categories: ['Móvil'],
-    stack: ['Kotlin', 'Jetpack Compose', 'CameraX', 'ML Kit'],
-    links: [{ label: 'Repositorio', url: 'https://github.com/juaco323/appQrUni' }],
-    images: [],
-  },
-  {
     id: 'qr-rn',
     year: '2025',
     name: 'QR Universidad',
