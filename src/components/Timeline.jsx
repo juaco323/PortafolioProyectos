@@ -34,11 +34,11 @@ const Timeline = () => {
                 <div className="absolute -left-3 mt-1.5 w-4 h-4 rounded-full bg-accent"></div>
                 <div>
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="text-accent font-semibold">2023 - Presente</span>
+                    <span className="text-accent font-semibold">2026</span>
                   </div>
-                  <h4 className="text-xl font-semibold text-white mb-1">Desarrollador Freelancer</h4>
-                  <p className="text-gray-400 text-sm mb-2">Trabajo Independiente</p>
-                  <p className="text-gray-500 text-sm">Desarrollo de múltiples proyectos web, móviles y de escritorio</p>
+                  <h4 className="text-xl font-semibold text-white mb-1">Desarrollador Full Stack — Calculadora de Salud Muscular Escolar</h4>
+                  <p className="text-gray-400 text-sm mb-2">Proyecto de título y práctica profesional · Universidad Andrés Bello</p>
+                  <p className="text-gray-500 text-sm">App móvil (React Native, TypeScript) y backend (FastAPI, Supabase) que evalúan la salud muscular de escolares a partir de videos, con visión por computador (OpenCV, MediaPipe, ArUco), modelos de machine learning y un asistente con LLM. Desplegada en el servidor de la universidad con Docker.</p>
                 </div>
               </div>
 
@@ -46,11 +46,11 @@ const Timeline = () => {
                 <div className="absolute -left-3 mt-1.5 w-4 h-4 rounded-full bg-gray-700"></div>
                 <div>
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="text-gray-400 font-semibold">Proyectos en Equipo</span>
+                    <span className="text-gray-400 font-semibold">2025</span>
                   </div>
-                  <h4 className="text-xl font-semibold text-white mb-1">Colaboración en Proyectos</h4>
-                  <p className="text-gray-400 text-sm mb-2">Metodologías Ágiles</p>
-                  <p className="text-gray-500 text-sm">Participación en proyectos universitarios y colaborativos</p>
+                  <h4 className="text-xl font-semibold text-white mb-1">Scrum Master y Developer — Reserva de espacios corporativos</h4>
+                  <p className="text-gray-400 text-sm mb-2">Proyecto universitario · Metodologías ágiles</p>
+                  <p className="text-gray-500 text-sm">Automatización de reservas de salas con workflows en n8n integrados con Google Workspace, desplegada con Docker y Portainer.</p>
                 </div>
               </div>
             </div>

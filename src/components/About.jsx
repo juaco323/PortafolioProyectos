@@ -15,7 +15,7 @@ const About = () => {
           <div className="space-y-6">
             <div className="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
               <h3 className="text-xl font-semibold text-accent mb-2">Experiencia</h3>
-              <p className="text-gray-400">Desarrollar aplicaciones independientes como freelancer en diversas plataformas y tecnologías.</p>
+              <p className="text-gray-400">Desarrollador Full Stack en mi proyecto de título y práctica profesional: app de evaluación de salud muscular escolar con visión por computador y machine learning.</p>
             </div>
             <div className="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
               <h3 className="text-xl font-semibold text-accent mb-2">Especialidades</h3>
