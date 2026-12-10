@@ -66,6 +66,56 @@ const Projects = () => {
       icon: "📱",
       github: "https://github.com/juaco323/appQrUni",
       images: []
+    },
+    {
+      id: 10,
+      name: "QR Universidad React Native",
+      description: "Aplicación móvil para gestión de códigos QR universitarios con React Native.",
+      type: "Móvil",
+      technologies: ["React Native", "JavaScript", "QR"],
+      icon: "📱",
+      github: "https://github.com/juaco323/QR-universidad-REACT-NATIVE",
+      images: ['/projects/project-2/1.jpeg', '/projects/project-2/2.jpeg', '/projects/project-2/3.jpeg']
+    },
+    {
+      id: 11,
+      name: "Sistema de reserva de salas",
+      description: "Proyecto académico de programación con enfoque en algoritmos y estructuras de datos.",
+      type: "Académico",
+      technologies: ["Python", "C", "Java"],
+      icon: "📚",
+      github: "https://github.com/juaco323/practicaN-1",
+      images: ['/projects/project-3/1.png', '/projects/project-3/2.png', '/projects/project-3/3.png']
+    },
+    {
+      id: 9,
+      name: "UNAB Sporting Court",
+      description: "Plataforma web para reserva y gestión de canchas deportivas de la universidad.",
+      type: "Web",
+      technologies: ["React", "Node.js", "MongoDB"],
+      icon: "🏀",
+      github: "https://github.com/rollingTrickster/unab-sporting-court",
+      images: ['/projects/project-4/1.png', '/projects/project-4/2.png', '/projects/project-4/3.png', '/projects/project-4/4.png', '/projects/project-4/5.png', '/projects/project-4/6.png']
+    },
+    {
+      id: 7,
+      name: "AppGato",
+      description: "Aplicación móvil divertida para entretenimiento y gestión de tareas.",
+      type: "Móvil",
+      technologies: ["React Native", "JavaScript"],
+      icon: "🐱",
+      github: "https://github.com/juaco323/AppGato",
+      images: []
+    },
+    {
+      id: 8,
+      name: "App Clima con API",
+      description: "Aplicación móvil que obtiene información meteorológica en tiempo real desde APIs externas.",
+      type: "Móvil",
+      technologies: ["React Native", "API REST", "JavaScript"],
+      icon: "🌤️",
+      github: "https://github.com/juaco323/App-clima-con-API",
+      images: ['/projects/project-8/1.jpeg', '/projects/project-8/2.jpeg', '/projects/project-8/3.jpeg']
     }
   ]
 

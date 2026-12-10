@@ -26,7 +26,7 @@ const Hero = () => {
 
             <div className="grid grid-cols-3 gap-6">
               <div>
-                <p className="text-3xl font-bold text-accent">6+</p>
+                <p className="text-3xl font-bold text-accent">10+</p>
                 <p className="text-gray-400 text-sm">Proyectos</p>
               </div>
               <div>
