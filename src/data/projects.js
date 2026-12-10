@@ -36,7 +36,7 @@ export const projects = [
       { label: 'App', url: 'https://github.com/juaco323/calculadoraMuscularAppMovil' },
       { label: 'Backend', url: 'https://github.com/juaco323/calculadoraMuscular_Backend' },
     ],
-    images: shots('calculadora', ['01-portada.webp', '02-login.webp', '03-historialEvaluaciones.webp', '04-evaltotal.webp', '07-resultado1.webp', '08-resultado3.webp', '09-seguimiento1.webp', '10-chatbot1.webp']),
+    images: shots('calculadora', ['01-portada.webp', '02-login.webp', '03-historialEvaluaciones.webp', '04-evaltotal.webp', '05-evSalto.webp', '06-evPush.webp', '07-resultado1.webp', '08-resultado3.webp', '09-seguimiento1.webp', '10-chatbot1.webp']),
   },
   {
     id: 'monitoreo',
