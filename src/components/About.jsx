@@ -1,35 +1,46 @@
-const About = () => {
-  return (
-    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700" data-scroll-animate>
-      <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl font-bold text-white mb-12 text-center">Acerca de mí</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div>
-            <p className="text-gray-400 text-lg mb-6 leading-relaxed">
-              Soy estudiante de último semestre de Ingeniería en Computación e Informática en la Universidad Andrés Bello. Desarrollo software de punta a punta: APIs con FastAPI, apps móviles con React Native y Kotlin, aplicaciones de escritorio con Tauri y Python, y plataformas IoT sobre AWS.
-            </p>
-            <p className="text-gray-400 text-lg mb-6 leading-relaxed">
-              Me caracterizo por el pensamiento crítico, liderazgo y trabajo en equipo, con un enfoque centrado en entregar valor real a clientes y empresas.
-            </p>
-          </div>
-          <div className="space-y-6">
-            <div className="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
-              <h3 className="text-xl font-semibold text-accent mb-2">Experiencia</h3>
-              <p className="text-gray-400">Desarrollador Full Stack en mi proyecto de título y práctica profesional: app de evaluación de salud muscular escolar con visión por computador y machine learning.</p>
-            </div>
-            <div className="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
-              <h3 className="text-xl font-semibold text-accent mb-2">Especialidades</h3>
-              <p className="text-gray-400">Pensamiento crítico, liderazgo, trabajo en equipo y enfoque en necesidades del cliente.</p>
-            </div>
-            <div className="bg-primary/50 backdrop-blur-sm border border-gray-700 rounded-lg p-6 hover:border-accent transition">
-              <h3 className="text-xl font-semibold text-accent mb-2">Educación</h3>
-              <p className="text-gray-400">Ingeniería en Computación e Informática - Último año</p>
-            </div>
-          </div>
+import { education } from '../data/profile'
+
+const facts = [
+  ['Enfoque', 'Backend, móvil, cloud e IoT'],
+  ['Metodología', 'Scrum · Scrum Master y developer'],
+  ['Ubicación', 'Viña del Mar, Chile'],
+]
+
+const About = () => (
+  <section id="about" className="section">
+    <div className="container-page grid gap-12 md:grid-cols-5">
+      <div className="md:col-span-3">
+        <p className="eyebrow">Sobre mí</p>
+        <h2 className="heading">Ingeniería aplicada a problemas reales</h2>
+        <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted">
+          <p>
+            Soy estudiante de último semestre de Ingeniería en Computación e Informática en la Universidad Andrés Bello.
+            Me gusta llevar los proyectos desde la idea hasta producción: diseñar la API, construir la app, contenerizarla y desplegarla.
+          </p>
+          <p>
+            Mi proyecto de título es una app de evaluación de salud muscular escolar que combina visión por computador,
+            machine learning y un asistente con LLM, hoy desplegada en el servidor de la universidad.
+          </p>
         </div>
       </div>
-    </section>
-  )
-}
+
+      <dl className="card divide-y divide-line self-start md:col-span-2">
+        {education.map((e) => (
+          <div key={e.title} className="p-5">
+            <dt className="text-sm text-muted">Formación · {e.period}</dt>
+            <dd className="mt-1 font-medium">{e.title}</dd>
+            <dd className="text-sm text-muted">{e.org}</dd>
+          </div>
+        ))}
+        {facts.map(([k, v]) => (
+          <div key={k} className="p-5">
+            <dt className="text-sm text-muted">{k}</dt>
+            <dd className="mt-1 font-medium">{v}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+)
 
 export default About

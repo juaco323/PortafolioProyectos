@@ -1,55 +1,30 @@
-const Hero = () => {
-  return (
-    <section id="home" className="pt-16 sm:pt-20 md:pt-24 pb-12 sm:pb-16 md:pb-16 px-4 sm:px-6 lg:px-8 min-h-screen flex items-center border-b border-gray-700">
-      <div className="max-w-7xl mx-auto w-full">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 items-center">
-          <div>
-            <p className="text-accent text-lg font-semibold mb-2">Bienvenido</p>
-            <h1 className="text-5xl sm:text-6xl font-bold text-white mb-4">
-              Joaquín Fuenzalida
-            </h1>
-            <p className="text-2xl text-gray-400 mb-3 font-semibold">
-              Ingeniero en Computación e Informática
-            </p>
-            <p className="text-gray-500 mb-6 text-lg leading-relaxed max-w-lg">
-              Estudiante de último semestre enfocado en backend y APIs, aplicaciones móviles y de escritorio, cloud/IoT y automatización con IA.
-            </p>
-            
-            <div className="flex gap-4 flex-wrap mb-8">
-              <a href="#projects" className="bg-accent text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 transition">
-                Ver Proyectos
-              </a>
-              <a href="#contact" className="border-2 border-accent text-accent px-8 py-3 rounded-lg font-semibold hover:bg-accent hover:text-white transition">
-                Contactarme
-              </a>
-            </div>
+import Icon from './Icon'
+import { profile } from '../data/profile'
 
-            <div className="grid grid-cols-3 gap-6">
-              <div>
-                <p className="text-3xl font-bold text-accent">10+</p>
-                <p className="text-gray-400 text-sm">Proyectos</p>
-              </div>
-              <div>
-                <p className="text-3xl font-bold text-accent">7</p>
-                <p className="text-gray-400 text-sm">Lenguajes</p>
-              </div>
-              <div>
-                <p className="text-3xl font-bold text-accent">∞</p>
-                <p className="text-gray-400 text-sm">Pasión</p>
-              </div>
-            </div>
-          </div>
-          <div className="hidden md:flex justify-center">
-            <div className="w-72 h-72 rounded-full bg-gradient-to-br from-accent to-blue-600 p-1">
-              <div className="w-full h-full rounded-full bg-secondary flex items-center justify-center text-8xl font-bold text-accent">
-                JF
-              </div>
-            </div>
-          </div>
-        </div>
+const Hero = () => (
+  <section id="home" className="container-page py-20 sm:py-28">
+    <div className="reveal max-w-3xl">
+      <p className="text-sm font-medium text-muted">{profile.location} · Ingeniería en Computación e Informática, UNAB</p>
+      <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-6xl">{profile.name}</h1>
+      <p className="mt-3 text-xl font-semibold text-accent sm:text-2xl">{profile.role}</p>
+      <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+        Desarrollo software de punta a punta: APIs y backend, aplicaciones móviles y de escritorio,
+        plataformas IoT sobre AWS y automatización con inteligencia artificial.
+      </p>
+
+      <div className="mt-8 flex flex-wrap gap-3">
+        <a href="#projects" className="btn-primary">Ver proyectos</a>
+        <a href={profile.cv} download className="btn-ghost"><Icon name="download" className="h-4 w-4" /> Descargar CV</a>
+        <a href="#contact" className="btn-ghost">Contacto</a>
       </div>
-    </section>
-  )
-}
+
+      <div className="mt-8 flex items-center gap-5 text-muted">
+        <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="hover:text-fg"><Icon name="github" /></a>
+        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-fg"><Icon name="linkedin" /></a>
+        <a href={`mailto:${profile.email}`} aria-label="Correo" className="hover:text-fg"><Icon name="mail" /></a>
+      </div>
+    </div>
+  </section>
+)
 
 export default Hero
