@@ -15,7 +15,7 @@ const Contact = () => (
         <p className="eyebrow">Contacto</p>
         <h2 className="heading">¿Conversamos?</h2>
         <p className="mt-4 max-w-2xl text-muted">
-          Estoy buscando oportunidades como desarrollador. Si tienes un puesto, una práctica o un proyecto en mente, escríbeme.
+          Estoy buscando oportunidades como desarrollador. Si tienes un puesto o un proyecto en mente, escríbeme.
         </p>
         <div className="mt-10 grid gap-10 lg:grid-cols-5">
           <div className="lg:col-span-3">
